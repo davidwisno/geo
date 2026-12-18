@@ -7,7 +7,8 @@
     "prepare": "git config core.hooksPath .githooks",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "release": "commit-and-tag-version"
+    "release": "commit-and-tag-version",
+    "data:corrections": "node --disable-warning=ExperimentalWarning scripts/apply-corrections.ts"
   },
   "keywords": [
     "country",
